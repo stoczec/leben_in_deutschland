@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useMemo, useState } from 'react';
+import { CATALOGUE, CHANGED_IDS } from '../data/catalogue';
 import dataNew from '../data/dataNew.js?base';
 
 const PROGRESS_KEY = 'progress';
@@ -11,8 +12,9 @@ const readAnswers = () => {
     const parsed = JSON.parse(localStorage.getItem(PROGRESS_KEY));
     if (!parsed || typeof parsed !== 'object') return {};
     const clean = {};
+    const outdated = (id) => parsed.catalogue !== CATALOGUE && CHANGED_IDS.has(id);
     for (const [id, idx] of Object.entries(parsed)) {
-      if (ansKeyById.has(Number(id)) && idx >= 1 && idx <= 4) clean[id] = idx;
+      if (ansKeyById.has(Number(id)) && !outdated(Number(id)) && idx >= 1 && idx <= 4) clean[id] = idx;
     }
     return clean;
   } catch {
@@ -49,7 +51,7 @@ export const ProgressProvider = ({ children }) => {
   const recordAnswer = useCallback((id, idx) => {
     setAnswers((prev) => {
       const next = { ...prev, [id]: idx };
-      localStorage.setItem(PROGRESS_KEY, JSON.stringify(next));
+      localStorage.setItem(PROGRESS_KEY, JSON.stringify({ ...next, catalogue: CATALOGUE }));
       return next;
     });
   }, []);

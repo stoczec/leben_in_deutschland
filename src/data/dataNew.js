@@ -140,10 +140,10 @@ const data = [
       },
       2: {
         de: 'Faustrecht',
-        en: 'vigilante justice',
+        en: 'rule of force',
         ua: 'кулачне право',
         ru: 'кулачное право',
-        ar: 'العدالة الذاتية',
+        ar: 'شريعة الغاب',
       },
       3: {
         de: 'Meinungsfreiheit',
@@ -1456,28 +1456,28 @@ const data = [
         en: 'First Minister',
         ua: 'Перший міністр',
         ru: 'Первый министр',
-        ar: 'الوزير الأول/ الوزيرة الأولى',
+        ar: 'الوزير الأول',
       },
       2: {
         de: 'Premierministerin/Premierminister',
         en: 'Prime Minister',
         ua: "Прем'єр-міністр",
         ru: 'Премьер-министр',
-        ar: 'رئيس الوزراء/ رئيسة الوزراء',
+        ar: 'رئيس الوزراء',
       },
       3: {
         de: 'Senatorin/Senator',
         en: 'Senator',
         ua: 'Сенатор',
         ru: 'Сенатор',
-        ar: 'عضو مجلس الشيوخ/ عضوة مجلس الشيوخ',
+        ar: 'عضو مجلس الشيوخ (سيناتور)',
       },
       4: {
         de: 'Ministerpräsidentin/Ministerpräsident',
         en: 'Minister President',
         ua: 'Міністр-президент',
         ru: 'Министр-президент',
-        ar: 'رئيس الوزراء/ رئيسة الوزراء',
+        ar: 'رئيس وزراء الولاية',
       },
     },
   },
@@ -1493,10 +1493,10 @@ const data = [
       ansKey: 2,
       1: {
         de: 'Staatenverbund.',
-        en: 'confederation of states.',
+        en: 'association of states.',
         ua: 'спілка держав.',
         ru: 'объединение государств.',
-        ar: 'تحالف الدول.',
+        ar: 'رابطة دول.',
       },
       2: {
         de: 'Bundesstaat.',
@@ -1510,7 +1510,7 @@ const data = [
         en: 'confederation of states.',
         ua: 'конфедерація держав.',
         ru: 'конфедерация государств.',
-        ar: 'تحالف الدول.',
+        ar: 'اتحاد كونفدرالي.',
       },
       4: {
         de: 'Zentralstaat.',
@@ -4705,10 +4705,10 @@ const data = [
 
       3: {
         de: 'aktiver Wahlkampf.',
-        en: 'active election campaign.',
+        en: 'active electioneering.',
         ua: 'активна передвиборча боротьба.',
         ru: 'активная предвыборная борьба.',
-        ar: 'حملة انتخابية نشطة.',
+        ar: 'معركة انتخابية نشطة.',
       },
 
       4: {
