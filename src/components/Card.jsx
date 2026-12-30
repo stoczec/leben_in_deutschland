@@ -146,7 +146,7 @@ const Card = forwardRef(
     };
 
     return (
-      <Article ref={ref} $variant={variant}>
+      <Article ref={ref} $variant={variant} $hasImage={Boolean(image)}>
         {image && (
           <ImageWrap $variant={variant}>
             <ImageInner $variant={variant}>
@@ -287,8 +287,9 @@ const Article = styled.article`
       animation: ${heroIn} 0.4s ease-out both;
     `}
 
-  ${({ $variant }) =>
+  ${({ $variant, $hasImage }) =>
     $variant === 'hero' &&
+    $hasImage &&
     heroAtWide(css`
       display: grid;
       grid-template-columns: 320px 1fr;
